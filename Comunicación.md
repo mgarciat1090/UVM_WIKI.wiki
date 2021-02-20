@@ -7,5 +7,6 @@ Pero más allá de lo que supone en el ámbito personal, la comunicación digita
 La adquisición de esta competencia es cada vez más necesaria dado que los usos y costumbres sociales están llevándonos a volcar toda la actividad social en el entorno digital. Esta realidad es tan clara, que incluso, cada día, aumenta la interdependencia entre la comunicación y las relaciones en el entorno digital y en el entorno físico.
 
 
-Referencia:
+###Referencia:
+
 Digital Smart Skills. (2017 ). Comunicación y colaboración: primer objeto de las competencias digitales. 19/02/2021, de Universidad Francisco de Victoria Sitio web: https://centro-documentacion-europea-ufv.eu/comunicacion-competencias-digitales/
