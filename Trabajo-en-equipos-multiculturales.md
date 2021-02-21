@@ -11,5 +11,4 @@ Desde nuestra perspectiva individual podemos acoger estos cambios o odiarlos, 
 
 ### Referencia:
 
-Cópiala y pégala en tu documento. La ficha bibliográfica es :
 Cesar Piqueras. (2014). Equipos multiculturales, los nuevos equipos. 21/02/2021, de cesarpiqueras.com Sitio web: https://www.cesarpiqueras.com/equipos-multiculturales-los-nuevos-equipos/
