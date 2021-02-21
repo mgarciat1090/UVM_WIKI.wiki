@@ -7,4 +7,4 @@ En la actualidad toda esta innovación ha dado origen a las tics (tecnologías d
 
 #### Referencia:
 
-MSc. Elizabeth Garcés Suárez, MSc. Emma Garcés Suárez, MSc. Orly Alcívar Fajardo. (2016). LAS TECNOLOGÍAS DE LA INFORMACIÓN EN EL CAMBIO DE LA EDUCACION SUPERIOR EN EL SIGLO XXI: REFLEXIONES PARA LA PRÁCTICA. 21/02/2021, de http://scielo.sld.cu/ Sitio web: http://scielo.sld.cu/scielo.php?script=sci_arttext&pid=S2218-36202016000400023
+MSc. Elizabeth Garcés Suárez, MSc. Emma Garcés Suárez, MSc. Orly Alcívar Fajardo. (2016). Las Tecnologías De La Información En El Cambio De La Educacion Superior En El Siglo XXI: Reflexiones Para La Práctica. 21/02/2021, de http://scielo.sld.cu/ Sitio web: http://scielo.sld.cu/scielo.php?script=sci_arttext&pid=S2218-36202016000400023
