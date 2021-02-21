@@ -12,3 +12,7 @@ Habiendo dicho esto en este punto se recomienda usar diferentes programas o herr
 En conclusión el aprendizaje va a depender 100% de la intención del estudiante aprender de la intenció, del docente de enseñar y de que los contenidos sean claros.
 
 ![Aprender a Aprender](https://tesolusa.files.wordpress.com/2015/05/atelier-online-learning.jpg)
+
+### Referencia:
+
+Luisa Guido Williamson. (2012). Qué es el Aprendizaje. En Aprender a Aprender(44). Estado de México, México: Red Tercer Milenio.
