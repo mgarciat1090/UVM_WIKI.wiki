@@ -1,5 +1,3 @@
-# Comunicación
-
 Al igual que ocurría con la Información, además del valor que pueda tener en el ámbito profesional, esta es una competencia necesaria en el desempeño personal al utilizar dispositivos conectados a internet y navegar por la Red. Es el primer paso para aprovechar las posibilidades intrínsecas del entorno digital, íntimamente ligado a las necesidades y posibilidades comunicativas y de información.
 
 
@@ -17,6 +15,8 @@ Los objetivos básicos a cumplir con esta competencia serían, siempre en el ám
 * Colaborar: usar herramientas y tecnologías digitales para procesos colaborativos, como la creación y producción conjuntas de recursos y conocimientos.
 * Comportarse: ser conscientes de las normas básicas de comportamiento en el uso de herramientas y tecnologías digitales. Saber adaptar estrategias de comunicación a una audiencia específica y estar atentos a la diversidad cultural y generacional en entornos digitales.
 * Identificarse: crear y gestionar múltiples identidades, así como ser capaz de proteger la propia reputación y lidiar con los datos que se producen con herramientas, entornos y servicios digitales.
+
+![Comunicación](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq5F6P7hT9GkN7vEV9XrvhfFVr2xgrpi9oSw&usqp=CAU)
 
 
 ### Referencia:
