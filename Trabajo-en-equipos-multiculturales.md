@@ -7,6 +7,8 @@ La globalización es una de las fuerzas fundamentales que conforman nuestro mund
 Para observar un ejemplo claro y cercano de este fenómeno, sólo es necesario que contemplemos la composición de la plantilla de cualquier multinacional, en la que a buen seguro encontraremos personas de entre 20 y 90 nacionalidades distintas.
 Desde nuestra perspectiva individual podemos acoger estos cambios o odiarlos, depende de la actitud con la que afrontemos este hecho. La realidad del mundo hoy día, nos demuestra que si no somos capaces de adaptarnos a estos cambios, salimos claramente perjudicados.
 
+![Equipos Multiculturales](https://www.cesarpiqueras.com/wp-content/uploads/2014/04/multiculturalidad.png.webp)
+
 ### Referencia:
 
 Cópiala y pégala en tu documento. La ficha bibliográfica es :
