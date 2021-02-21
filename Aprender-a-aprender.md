@@ -11,4 +11,4 @@ Podemos empezar este resumen con qué es el aprendizaje, el aprendizaje consiste
 Habiendo dicho esto en este punto se recomienda usar diferentes programas o herramientas para mejorar el aprendizaje tales pueden ser resúmenes, mapas conceptuales, mapas mentales, infografías etc. Estás herramientas te ayudarán a tener una idea más globalizada del tema a tratar.
 En conclusión el aprendizaje va a depender 100% de la intención del estudiante aprender de la intenció, del docente de enseñar y de que los contenidos sean claros.
 
-[https://tesolusa.files.wordpress.com/2015/05/atelier-online-learning.jpg](Aprender a Aprender)
+![Aprender a Aprender](https://tesolusa.files.wordpress.com/2015/05/atelier-online-learning.jpg)
